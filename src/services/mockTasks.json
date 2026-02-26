@@ -1,0 +1,338 @@
+[
+  {
+    "id": "1",
+    "title": "Implement authentication",
+    "description": "Add JWT-based auth",
+    "status": "todo",
+    "priority": "high",
+    "assignee": "Bob Smith",
+    "tags": [
+      "backend",
+      "security"
+    ],
+    "createdAt": 1732096800000,
+    "updatedAt": 1732096800000
+  },
+  {
+    "id": "2",
+    "title": "Design new landing page",
+    "description": "Create mockups for homepage redesign",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "Alice Johnson",
+    "tags": [
+      "design",
+      "frontend"
+    ],
+    "createdAt": 1732026600000,
+    "updatedAt": 1732026600000
+  },
+  {
+    "id": "3",
+    "title": "Fix payment gateway bug",
+    "description": "Users unable to complete checkout",
+    "status": "todo",
+    "priority": "high",
+    "assignee": "Bob Smith",
+    "tags": [
+      "backend",
+      "urgent"
+    ],
+    "createdAt": 1732180500000,
+    "updatedAt": 1732180500000
+  },
+  {
+    "id": "4",
+    "title": "Refactor task reducer",
+    "description": "Simplify state transitions and remove duplication",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "Alice Johnson",
+    "tags": [
+      "refactor",
+      "frontend"
+    ],
+    "createdAt": 1731917400000,
+    "updatedAt": 1731917400000
+  },
+  {
+    "id": "5",
+    "title": "Add API rate limiting",
+    "description": "Protect endpoints from burst traffic",
+    "status": "todo",
+    "priority": "high",
+    "assignee": "Bob Smith",
+    "tags": [
+      "backend",
+      "security"
+    ],
+    "createdAt": 1731865500000,
+    "updatedAt": 1731865500000
+  },
+  {
+    "id": "6",
+    "title": "Improve onboarding flow",
+    "description": "Reduce first-session drop-off",
+    "status": "done",
+    "priority": "low",
+    "assignee": "Carol Williams",
+    "tags": [
+      "ux",
+      "frontend"
+    ],
+    "createdAt": 1731754800000,
+    "updatedAt": 1731754800000
+  },
+  {
+    "id": "7",
+    "title": "Set up monitoring dashboards",
+    "description": "Add service-level charts and alerts",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "David Brown",
+    "tags": [
+      "devops",
+      "performance"
+    ],
+    "createdAt": 1731677100000,
+    "updatedAt": 1731677100000
+  },
+  {
+    "id": "8",
+    "title": "Write integration tests",
+    "description": "Cover login, payments, and task updates",
+    "status": "todo",
+    "priority": "medium",
+    "assignee": "Eve Davis",
+    "tags": [
+      "testing",
+      "backend"
+    ],
+    "createdAt": 1731577200000,
+    "updatedAt": 1731577200000
+  },
+  {
+    "id": "9",
+    "title": "Optimize bundle size",
+    "description": "Trim dependencies and lazy-load large modules",
+    "status": "done",
+    "priority": "low",
+    "assignee": "Frank Miller",
+    "tags": [
+      "performance",
+      "frontend"
+    ],
+    "createdAt": 1731499200000,
+    "updatedAt": 1731499200000
+  },
+  {
+    "id": "10",
+    "title": "Implement audit logs",
+    "description": "Track critical user and admin actions",
+    "status": "todo",
+    "priority": "high",
+    "assignee": "Grace Wilson",
+    "tags": [
+      "security",
+      "backend"
+    ],
+    "createdAt": 1731428400000,
+    "updatedAt": 1731428400000
+  },
+  {
+    "id": "11",
+    "title": "Polish mobile layout",
+    "description": "Fix spacing and touch targets on small screens",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "Henry Moore",
+    "tags": [
+      "frontend",
+      "ux"
+    ],
+    "createdAt": 1731311400000,
+    "updatedAt": 1731311400000
+  },
+  {
+    "id": "12",
+    "title": "Harden file upload validations",
+    "description": "Reject unsafe types and oversized payloads",
+    "status": "todo",
+    "priority": "high",
+    "assignee": "Alice Johnson",
+    "tags": [
+      "security",
+      "backend"
+    ],
+    "createdAt": 1731234900000,
+    "updatedAt": 1731234900000
+  },
+  {
+    "id": "13",
+    "title": "Document deployment process",
+    "description": "Create a concise runbook for releases",
+    "status": "done",
+    "priority": "low",
+    "assignee": "Bob Smith",
+    "tags": [
+      "docs",
+      "devops"
+    ],
+    "createdAt": 1731157500000,
+    "updatedAt": 1731157500000
+  },
+  {
+    "id": "14",
+    "title": "Add keyboard accessibility",
+    "description": "Improve focus management and key navigation",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "Carol Williams",
+    "tags": [
+      "frontend",
+      "ux"
+    ],
+    "createdAt": 1731075300000,
+    "updatedAt": 1731075300000
+  },
+  {
+    "id": "15",
+    "title": "Migrate legacy API endpoint",
+    "description": "Move old endpoint to v2 contract",
+    "status": "todo",
+    "priority": "high",
+    "assignee": "David Brown",
+    "tags": [
+      "backend",
+      "refactor"
+    ],
+    "createdAt": 1730969700000,
+    "updatedAt": 1730969700000
+  },
+  {
+    "id": "16",
+    "title": "Review analytics events",
+    "description": "Ensure event names and payloads are consistent",
+    "status": "done",
+    "priority": "low",
+    "assignee": "Eve Davis",
+    "tags": [
+      "frontend",
+      "docs"
+    ],
+    "createdAt": 1730916600000,
+    "updatedAt": 1730916600000
+  },
+  {
+    "id": "17",
+    "title": "Stabilize websocket reconnect",
+    "description": "Handle backoff and stale connection cleanup",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "Frank Miller",
+    "tags": [
+      "backend",
+      "performance"
+    ],
+    "createdAt": 1730807100000,
+    "updatedAt": 1730807100000
+  },
+  {
+    "id": "18",
+    "title": "Add conflict resolution UI",
+    "description": "Expose merge choices when concurrent edits occur",
+    "status": "todo",
+    "priority": "medium",
+    "assignee": "Grace Wilson",
+    "tags": [
+      "frontend",
+      "feature"
+    ],
+    "createdAt": 1730711100000,
+    "updatedAt": 1730711100000
+  },
+  {
+    "id": "19",
+    "title": "Improve query indexing",
+    "description": "Reduce latency on task search endpoints",
+    "status": "done",
+    "priority": "medium",
+    "assignee": "Henry Moore",
+    "tags": [
+      "backend",
+      "performance"
+    ],
+    "createdAt": 1730647800000,
+    "updatedAt": 1730647800000
+  },
+  {
+    "id": "20",
+    "title": "Create release checklist",
+    "description": "Standardize pre-release validation",
+    "status": "todo",
+    "priority": "low",
+    "assignee": "Bob Smith",
+    "tags": [
+      "docs",
+      "process"
+    ],
+    "createdAt": 1730542800000,
+    "updatedAt": 1730542800000
+  },
+  {
+    "id": "21",
+    "title": "Improve dark mode contrast",
+    "description": "Ensure WCAG-compliant text and surface contrast",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "Alice Johnson",
+    "tags": [
+      "design",
+      "frontend"
+    ],
+    "createdAt": 1730464800000,
+    "updatedAt": 1730464800000
+  },
+  {
+    "id": "22",
+    "title": "Add bulk task actions",
+    "description": "Support multi-select update and delete",
+    "status": "todo",
+    "priority": "high",
+    "assignee": "Alice Johnson",
+    "tags": [
+      "feature",
+      "frontend"
+    ],
+    "createdAt": 1730363100000,
+    "updatedAt": 1730363100000
+  },
+  {
+    "id": "23",
+    "title": "Upgrade dependency baseline",
+    "description": "Align core packages with latest secure versions",
+    "status": "done",
+    "priority": "low",
+    "assignee": "Bob Smith",
+    "tags": [
+      "refactor",
+      "security"
+    ],
+    "createdAt": 1730304300000,
+    "updatedAt": 1730304300000
+  },
+  {
+    "id": "24",
+    "title": "Add smoke test pipeline",
+    "description": "Run critical-path checks on each PR",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "Carol Williams",
+    "tags": [
+      "testing",
+      "devops"
+    ],
+    "createdAt": 1730195700000,
+    "updatedAt": 1730195700000
+  }
+]
